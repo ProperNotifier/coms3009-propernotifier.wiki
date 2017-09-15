@@ -12,4 +12,5 @@ Component diagram explanation:
 Class diagram explanation:
 
 Deployment diagram explanation:
-
+The database with all the users and the recommender system is deployed on the web server and communicates to the computational server through a transmission control protocol. In this communication portal the  information returned by the segmentation and optical character recognition is  
+The web application is deployed on the Desktop web browser and communicates
