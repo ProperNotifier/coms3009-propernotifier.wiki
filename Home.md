@@ -7,11 +7,11 @@ The focus is to design a system with which students could photograph their class
 Team: Mamello Maseko (@Mellow-Mimz), Meriam Elabor (@1076589), Phoshoko Ernest(@1114422), Mahlekenyane Tseole(@Mahlekenyane) and Tau Merand(@TauMerand)
 
 ## High level architecture layout overview:
-### *Component Diagram:
+* ### Component Diagram:
 ![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/ComponentDiagram1.png)
 
 Component diagram explanation:
-### * Class Diagram:
+* ### Class Diagram:
 Class diagram explanation:
 
 * ### Deployment Diagram:
