@@ -16,7 +16,7 @@ The diagram consists of the Webapp which will be hosted on the web browser. Busi
 
  
 * ### Class Diagram:
-Class diagram explanation:
+**Class diagram explanation:**
 
 * ### Deployment Diagram:
 ![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/DeploymentDiagram1.png)
