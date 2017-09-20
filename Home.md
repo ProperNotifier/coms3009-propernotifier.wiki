@@ -1,4 +1,4 @@
-## Welcome to the COMS3009-ProperNotifier wiki!
+# Welcome to the COMS3009-ProperNotifier wiki!
 
 This project is for COMS3009, Software Design, at the University of the Witwatersrand
 
@@ -6,17 +6,17 @@ The focus is to design a system with which students could photograph their class
 
 Team: Mamello Maseko (@Mellow-Mimz), Meriam Elabor (@1076589), Phoshoko Ernest(@1114422), Mahlekenyane Tseole(@Mahlekenyane) and Tau Merand(@TauMerand)
 
-# High level architecture layout overview:
-
+## High level architecture layout overview:
+### *Component Diagram:
 ![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/ComponentDiagram1.png)
 
 Component diagram explanation:
-
+### * Class Diagram:
 Class diagram explanation:
 
-
+* ### Deployment Diagram:
 ![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/DeploymentDiagram1.png)
 
 Deployment diagram explanation:
-The database with all the users and the recommender system is deployed on the web server and communicates to the computational server through a transmission control protocol. In this communication portal the  information returned by the segmentation and optical character recognition is  
+The database with all the users and the recommender system is deployed on the web server and communicates to the computational server through a transmission control protocol. In this communication portal the information returned by the segmentation and optical character recognition is  
 The web application is deployed on the Desktop web browser and communicates
