@@ -6,10 +6,14 @@ The focus is to design a system with which students could photograph their class
 
 Team: Mamello Maseko (@Mellow-Mimz), Meriam Elabor (@1076589), Phoshoko Ernest(@1114422), Mahlekenyane Tseole(@Mahlekenyane) and Tau Merand(@TauMerand)
 
+![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/ComponentDiagram1.png)
 
 Component diagram explanation:
 
 Class diagram explanation:
+
+
+![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/DeploymentDiagram1.png)
 
 Deployment diagram explanation:
 The database with all the users and the recommender system is deployed on the web server and communicates to the computational server through a transmission control protocol. In this communication portal the  information returned by the segmentation and optical character recognition is  
