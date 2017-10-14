@@ -16,12 +16,12 @@ The diagram consists of the Webapp which will be hosted on the web browser. Busi
 
  
 * ### Sequence Diagram:
-
-**Class diagram explanation:**
+![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/SequenceDiagram1.jpg)
+**Sequence diagram explanation:**
 
 * ### Deployment Diagram:
 ![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/DeploymentDiagram1.png)
 
 **Deployment diagram explanation:**
 
-The web server will be used to deploy the database storing all the basic user information(i.e login details, signup details), the recommender system which will recommend notes to users based on their interests(i.e authors,courses, etc...) and the business logic which is the manner in which we communicate with node.js. This communicates to the computational server through TCP/ip. The computational server will be handling the computing of segmentation on the given image and sending to OCR and pyOCR to get all recognized texts. This communicates to the file server through TCP/ip. Once segmentation and OCR is done then on the file server a latex form of the text will generated. The file server will be handling/storing all the pdf or latex files that have been generated. The web application can be deployed on the users computer web browser or mobile web browser.
+The web server will be used to deploy the database storing all the basic user information(i.e login details, signup details), the recommender system which will recommend notes to users based on their interests(i.e authors,courses, etc...) and the business logic which is the manner in which we communicate with node.js. This communicates to the computational server through TCP/ip. The computational server will be handling the computing of segmentation on the given image and sending to OCR and pyOCR which is a service that gets all recognized texts. This communicates to the file server through TCP/ip. Once segmentation and OCR is done then on the file server a latex form of the text will generated. The file server will be handling/storing all the pdf or latex files that have been generated. The web application can be deployed on the users computer web browser or mobile web browser.
