@@ -17,6 +17,10 @@ The diagram consists of the Webapp which will be hosted on the web browser. Busi
  
 * ### Sequence Diagram:
 ![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/SequenceDiagram1.jpg)
+* ### Log-in Sequence Diagram:
+![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/LogIn%20SequenceDiagram.png)
+
+* ### Sequence Diagram:
 **Sequence diagram explanation:**
 
 
