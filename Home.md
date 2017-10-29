@@ -14,14 +14,17 @@ Team: Mamello Maseko (@Mellow-Mimz), Meriam Elabor (@1076589), Phoshoko Ernest(@
 
 The diagram consists of the Webapp which will be hosted on the web browser. Business Logic which will control how things communicate with one another based on what we hold as priority(i.e performance). It communicates with the recommender system through the interface irecommend to post on the app all the notes it recommends. This is done through the SQL interface which connects the user database to the recommender system thus making the recommended notes user specific. From the py_func interface we get the results in pyOCR retrieved from the segmentation which uses the sk_image and sk_learn libraries, the resulting text obtained by OCR through the REC interface which will be communicated to the Latex Generator to generate the latex document through the interface Lat_Gen. These latex files will be stored on the file database through DB API. These documents will be made available to the user through the business logic which communicates via the node.js interface.
 
- 
 * ### Sequence Diagram:
 ![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/SequenceDiagram1.jpg)
+
 * ### Log-in Sequence Diagram:
 ![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/LogIn%20SequenceDiagram.png)
 
 * ### Web-application read and edit sequence diagram:
 ![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/WebApp%20Read%20and%20Edit%20Sequence%20diagram.png)
+
+* ### Web-application upload sequence diagram:
+https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/WebApp%20Upload%20Sequence%20diagram1.png
 
 * ### Sequence Diagram:
 **Sequence diagram explanation:**
