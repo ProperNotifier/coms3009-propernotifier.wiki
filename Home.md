@@ -35,9 +35,12 @@ The diagram consists of the Webapp which will be hosted on the web browser. Busi
 * ### Web-application read, delete and edit sequence diagram:
 ![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/WebApp%20Read%20and%20Edit%20Sequence%20diagram.png)
 
+* ### Market place sequence diagram:
+![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/Market%20Place%20SequenceDiagram.png)
+
 **Sequence diagrams explanation:**
 
-The sequence diagram give an overview how process work and how they are connected. As a new user, you can sign-up to become an authenticated user via an email notification and login to use Noted anytime. You can use the application to create, read, edit and delete notes. To create notes, you upload an image and the business logic calls PyOCR to perform segmentation and recognition(OCR) and generates a latex file and pdf document which get stored. To read you notes, you can either read the latex or pdf document. You can edit notes either when you have just uploaded the image or through the latex file. In order to delete notes, it can be done when editing the latex file.
+The sequence diagram give an overview how process work and how they are connected. As a new user, you can sign-up to become an authenticated user via an email notification and login to use Noted anytime. You can use the application to create, read, edit, delete and buy notes. To create notes, you upload an image and the business logic calls PyOCR to perform segmentation and recognition(OCR) and generates a latex file and pdf document which get stored. To read you notes, you can either read the latex or pdf document. You can edit notes either when you have just uploaded the image or through the latex file. In order to delete notes, it can be done when editing the latex file. To buy notes, the user can find the available books on the store page and simply purchase it buy clicking on it.
 
 * ### Deployment Diagram:
 ![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/DeploymentDiagram1.png)
