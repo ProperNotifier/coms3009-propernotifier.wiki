@@ -32,7 +32,7 @@ The diagram consists of the Webapp which will be hosted on the web browser. Busi
 * ### Web-application upload sequence diagram:
 ![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/WebApp%20Upload%20Sequence%20diagram1.png)
 
-* ### Web-application read and edit sequence diagram:
+* ### Web-application read, delete and edit sequence diagram:
 ![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/WebApp%20Read%20and%20Edit%20Sequence%20diagram.png)
 
 **Sequence diagrams explanation:**
