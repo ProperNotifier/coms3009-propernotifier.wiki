@@ -11,8 +11,9 @@ The key non-functional requirements for this project are:
 * Deployment
 * Agility (the ability to respond quickly to a constantly changing environment.)
 
-The architectural pattern of our system is a mixture of an event-driven and micro-service architecture because, 
+The architectural pattern of our system is a mixture of an event-driven and micro-service architecture because,we created a website it follows naturally that the system designed has an aspect of being an even-driven architecture.
 
+To create a micro-service system it is easy to develop when considering each section of the system as a module. We view the entire system as a collection of modules that work independently but, create one big system. In the creation of the system we were not too concerned about the speed performance but, on the points mentioned above.   
 
 Team: Mamello Maseko (@Mellow-Mimz), Meriam Elabor (@1076589), Phoshoko Ernest(@1114422), Mahlekenyane Tseole(@Mahlekenyane) and Tau Merand(@TauMerand)
 
