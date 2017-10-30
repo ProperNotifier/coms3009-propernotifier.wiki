@@ -45,3 +45,6 @@ The sequence diagram give an overview how process work and how they are connecte
 **Deployment diagram explanation:**
 
 The web server will be used to deploy the database storing all the basic user information(i.e login details, sign up details), the recommender system which will recommend notes to users based on their interests(i.e authors,courses, etc...) and the business logic which is the manner in which we communicate with node.js. This communicates to the computational server through TCP/ip. The computational server will be handling the computing of segmentation on the given image and sending to OCR and pyOCR which is a service that gets all recognized texts. This communicates to the file server through TCP/ip. Once segmentation and OCR is done then on the file server a latex form of the text will generated. The file server will be handling/storing all the pdf or latex files that have been generated. The web application can be deployed on the users computer web browser or mobile web browser.
+
+* ## UML diagram of database structure:
+![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/noted_UML.png)
