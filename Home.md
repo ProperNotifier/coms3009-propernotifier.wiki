@@ -48,3 +48,5 @@ The web server will be used to deploy the database storing all the basic user in
 
 * ## UML diagram of database structure:
 ![](https://github.com/ProperNotifier/coms3009-propernotifier/blob/StarUML/noted_UML.png)
+**UML diagram explanation:**
+Each authenticated user can have none or multiple books. Each book that a user can put up multiple books on the market to be sold or previewed by other users. Each book that the user owns can be rated by multiple users using the web-application.
