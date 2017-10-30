@@ -8,6 +8,10 @@ The key non-functional requirements for this project are:
 * Scalability 
 * Ease of use (usability)
 * Robustness (reliability)
+* Deployment
+* Agility (the ability to respond quickly to a constantly changing environment.)
+
+The architectural pattern of our system is a mixture of an event-driven and micro-service architecture because, 
 
 
 Team: Mamello Maseko (@Mellow-Mimz), Meriam Elabor (@1076589), Phoshoko Ernest(@1114422), Mahlekenyane Tseole(@Mahlekenyane) and Tau Merand(@TauMerand)
